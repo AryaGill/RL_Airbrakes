@@ -26,5 +26,3 @@ source .venv/bin/activate
 python -m pip install jupyter ipykernel numpy matplotlib gymnasium stable-baselines3 torch
 jupyter notebook project.ipynb
 ```
-
-Run the cells from top to bottom with this directory as the working directory. The included models are loaded without training; if a checkpoint is missing, the notebook trains a replacement, which takes longer than one minute. The notebook has been checked using Python 3.12.13, Gymnasium 1.4.0, and Stable-Baselines3 2.9.2.
